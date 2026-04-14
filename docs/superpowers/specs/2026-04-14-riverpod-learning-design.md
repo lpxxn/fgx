@@ -121,8 +121,12 @@ ref.watch(myProvider).when(
 
 ## 技术栈
 
+**运行环境：** Flutter 3.x（稳定版）/ Dart 3.x，目标平台为 **移动端（iOS + Android）**，同时兼容 Flutter Web（用于快速预览）。
+
 | 依赖 | 版本要求 | 用途 |
 |------|---------|------|
+| Flutter SDK | ^3.22.x | 框架本体 |
+| Dart SDK | ^3.4.x | 语言运行时（Flutter SDK 附带） |
 | `flutter_riverpod` | ^2.6.x | 核心状态管理库 |
 | `riverpod_annotation` | ^2.x | 代码生成注解（第四阶段） |
 | `riverpod_generator` | ^2.x | 代码生成器（第四阶段） |
